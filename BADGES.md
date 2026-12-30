@@ -8,3 +8,5 @@
 - Pair Extraordinaire squash merge
 
 - Collaborative PR co-authored with ouroboros1X
+
+- Pair merge 1
